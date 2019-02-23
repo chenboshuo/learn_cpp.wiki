@@ -1,6 +1,6 @@
 - [第一章 C++的变迁](https://github.com/chenboshuo/cpp_learning/wiki/第一章-C--的变迁#第一章-c的变迁)
 	- [1.1 计算机程序](https://github.com/chenboshuo/cpp_learning/wiki/第一章-C--的变迁#11-计算机程序)
-	- [1.2 C++ / 标准C++](https://github.com/chenboshuo/cpp_learning/wiki/第一章-C--的变迁#12-c-标准c)
+	- [1.2 C++ / 标准C++](https://github.com/chenboshuo/cpp_learning/wiki/第一章-C--的变迁#1.2 C++ / 标准C++)
 	- [1.3 标准C++](https://github.com/chenboshuo/cpp_learning/wiki/第一章-C--的变迁#13-标准c)
 	- [1.4 名字空间](https://github.com/chenboshuo/cpp_learning/wiki/第一章-C--的变迁#14-名字空间)
 	- [1.5 cin，cout，endl，cerr](https://github.com/chenboshuo/cpp_learning/wiki/第一章-C--的变迁#15-cincoutendlcerr)
